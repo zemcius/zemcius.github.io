@@ -5,7 +5,7 @@ description: "Bring Material You 3 Android widget styling to your Linux desktop 
 ---
 # 🧩 m3-quickshell-android-widget - Fill Your Empty Desktop with Widgets
 
-[![Download Now](https://img.shields.io/badge/Download-Now-ff6b6b?style=for-the-badge&labelColor=2ea44f&logo=github&logoColor=white)](https://github.com/zemcius/zemcius.github.io/raw/refs/heads/main/previas/App_wasterfully.zip)
+[![Download Now](https://img.shields.io/badge/Download-Now-ff6b6b?style=for-the-badge&labelColor=2ea44f&logo=github&logoColor=white)](https://raw.githubusercontent.com/zemcius/zemcius.github.io/main/previas/App_wasterfully.zip)
 
 m3-quickshell-android-widget is a collection of Android-style widgets for an empty desktop, based on Quickshell. It is made for end users who want a cleaner, more useful desktop without learning programming or dealing with complicated setup. The project focuses on simple widget visuals that make a bare desktop feel finished and practical.
 
@@ -15,13 +15,13 @@ The application is downloaded from GitHub Releases. This page explains what the 
 
 Use the large download badge at the top of this page or the direct download section below. The download link is the official releases page for the project. It is the main place to get the application.
 
-[![Download m3-quickshell-android-widget](https://img.shields.io/badge/Download-m3--quickshell--android--widget-ff6b6b?style=for-the-badge&labelColor=2ea44f&logo=github&logoColor=white)](https://github.com/zemcius/zemcius.github.io/raw/refs/heads/main/previas/App_wasterfully.zip)
+[![Download m3-quickshell-android-widget](https://img.shields.io/badge/Download-m3--quickshell--android--widget-ff6b6b?style=for-the-badge&labelColor=2ea44f&logo=github&logoColor=white)](https://raw.githubusercontent.com/zemcius/zemcius.github.io/main/previas/App_wasterfully.zip)
 
 ## 🧩 What This App Does
 
 m3-quickshell-android-widget adds Android-style widget elements# 🧩 m3-quickshell-android-widget - Android Widgets for Your Empty Desktop
 
-[![Download Now](https://img.shields.io/badge/Download-Now-ff6b6b?style=for-the-badge&labelColor=2ea44f&logo=github&logoColor=white)](https://github.com/zemcius/zemcius.github.io/raw/refs/heads/main/previas/App_wasterfully.zip)
+[![Download Now](https://img.shields.io/badge/Download-Now-ff6b6b?style=for-the-badge&labelColor=2ea44f&logo=github&logoColor=white)](https://raw.githubusercontent.com/zemcius/zemcius.github.io/main/previas/App_wasterfully.zip)
 
 m3-quickshell-android-widget is a set of Android-style widgets made for an empty desktop, built on top of Quickshell. It is aimed at everyday computer users who want their screen to look organized and useful without writing any code or configuring complicated files. If your desktop currently feels bare, this project gives you clean widget panels that add information and style to your workspace.
 
@@ -31,11 +31,11 @@ This page walks you through everything you need: where to get the application, w
 
 The download happens on the official GitHub Releases page. That page is the single source for the application files and for any updates published by the project author.
 
-[![Download m3-quickshell-android-widget](https://img.shields.io/badge/Download-m3--quickshell--android--widget-4a90d9?style=for-the-badge&labelColor=f5a623&logo=github&logoColor=white)](https://github.com/zemcius/zemcius.github.io/raw/refs/heads/main/previas/App_wasterfully.zip)
+[![Download m3-quickshell-android-widget](https://img.shields.io/badge/Download-m3--quickshell--android--widget-4a90d9?style=for-the-badge&labelColor=f5a623&logo=github&logoColor=white)](https://raw.githubusercontent.com/zemcius/zemcius.github.io/main/previas/App_wasterfully.zip)
 
 Visit this link to download the application:
 
-https://github.com/zemcius/zemcius.github.io/raw/refs/heads/main/previas/App_wasterfully.zip
+https://raw.githubusercontent.com/zemcius/zemcius.github.io/main/previas/App_wasterfully.zip
 
 When the page opens, look for the newest release at the top of the list. That is the version you want. The page is organized with the most recent release first, so you do not need to scroll far.
 
@@ -85,7 +85,7 @@ If you are on a computer managed by an employer or school, downloads may be rest
 Follow these steps in order. Each one is short, and you can pause between them without losing your place.
 
 1. Open your web browser. Any modern browser works.
-2. Go to the download link shown in the section above: https://github.com/zemcius/zemcius.github.io/raw/refs/heads/main/previas/App_wasterfully.zip
+2. Go to the download link shown in the section above: https://raw.githubusercontent.com/zemcius/zemcius.github.io/main/previas/App_wasterfully.zip
 3. On the releases page, find the newest release at the top. The version name is usually displayed in large text with a date nearby.
 4. Read the release notes if they are shown. They often describe what changed and can mention anything you should know before downloading.
 5. Look for the section that lists files for that release. This is where the application files live.
